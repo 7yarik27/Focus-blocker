@@ -82,5 +82,3 @@ Header toggles: 🔔 notifications · ☀️/🌙 theme · EN/RU language.
 Focus Lock has no analytics, no accounts and no server of its own. Everything is
 stored locally via `browser.storage`, and the manifest declares
 `data_collection_permissions: none`.
-
-## Project structure
