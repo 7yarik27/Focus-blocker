@@ -1,0 +1,79 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head>
+<body class="popup">
+  <header>
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle class="dot" cx="12" cy="12" r="3.2"/></svg>
+      <h1 data-i18n="title"></h1>
+    </div>
+    <div class="tools">
+      <button id="sound" class="icon" type="button" data-i18n-title="sound"></button>
+      <button id="theme" class="icon" type="button" data-i18n-title="theme"></button>
+      <button id="lang" class="icon txt" type="button" data-i18n-title="language"></button>
+    </div>
+  </header>
+
+  <main id="setup">
+    <section>
+      <h2 data-i18n="total"></h2>
+      <div class="duo">
+        <div class="stepper" data-id="h" data-min="0" data-max="23"></div><span class="unit" data-i18n="h"></span>
+        <div class="stepper" data-id="m" data-min="0" data-max="59"></div><span class="unit" data-i18n="min"></span>
+      </div>
+    </section>
+
+    <section>
+      <label class="switch-row"><span data-i18n="breaks"></span><span class="switch"><input id="brk" type="checkbox"><i></i></span></label>
+      <div id="brkFields" class="fields">
+        <div class="field"><span data-i18n="every"></span>
+          <div class="ctl"><div class="stepper" data-id="every" data-min="1" data-max="240"></div><span class="unit" data-i18n="min"></span></div></div>
+        <div class="field"><span data-i18n="rest"></span>
+          <div class="ctl"><div class="stepper" data-id="rest" data-min="1" data-max="120"></div><span class="unit" data-i18n="min"></span></div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="sites"></h2>
+      <ul id="list"></ul>
+      <div class="add">
+        <input id="site" type="text" spellcheck="false" autocomplete="off" data-i18n-ph="ph">
+        <button id="add" class="icon" type="button" data-i18n-title="add"><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+      </div>
+      <button id="addCur" class="linkbtn" type="button"><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span data-i18n="addCur"></span></button>
+    </section>
+
+    <section>
+      <label class="switch-row"><span data-i18n="strict"></span><span class="switch"><input id="strict" type="checkbox"><i></i></span></label>
+      <p class="hint" data-i18n="strictHint"></p>
+    </section>
+
+    <p id="err" class="err" role="alert"></p>
+    <button id="start" class="primary" type="button"></button>
+  </main>
+
+  <main id="run" hidden>
+    <div class="ringwrap">
+      <svg class="ring" viewBox="0 0 200 200"><circle class="track" cx="100" cy="100" r="90"/><circle id="arc" class="arc" cx="100" cy="100" r="90"/></svg>
+      <div class="center">
+        <span id="phase" class="pill"></span>
+        <div id="big" class="big">00:00:00</div>
+        <div id="sub" class="muted"></div>
+      </div>
+    </div>
+    <dl id="stats" class="stats">
+      <div id="totalbox"><dt data-i18n="left"></dt><dd id="totalv"></dd></div>
+      <div id="nextbox"><dt data-i18n="nextBreak"></dt><dd id="nextv"></dd></div>
+    </dl>
+    <button id="postpone" class="outline" type="button" hidden></button>
+    <div id="locked" class="locked" hidden>
+      <svg class="ico" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+      <span data-i18n="strictOn"></span>
+    </div>
+    <button id="stop" class="quiet" type="button"></button>
+  </main>
+
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Focus Lock</title><link rel="stylesheet" href="style.css"></head>
+<body class="page">
+  <div class="card">
+    <div class="badge"><svg class="ico" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+    <h1 data-i18n="blockedTitle"></h1>
+    <span class="host" id="host" hidden></span>
+    <div class="big" id="time">00:00:00</div>
+    <div class="bar"><i id="fill"></i></div>
+    <div class="muted" id="what"></div>
+    <p class="msg" data-i18n="blockedText"></p>
+    <h2 data-i18n="allowed"></h2>
+    <div id="links" class="links"></div>
+  </div>
+  <script src="common.js"></script>
+  <script src="blocked.js"></script>
+</body>
+</html>

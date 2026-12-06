@@ -1,0 +1,44 @@
+{
+  "manifest_version": 2,
+  "name": "Focus Lock",
+  "version": "1.3.0",
+  "description": "Blocks every site except the ones you study on. Timer, breaks, saved sites.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "webRequest",
+    "webRequestBlocking",
+    "notifications",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "common.js",
+      "background.js"
+    ],
+    "persistent": true
+  },
+  "browser_action": {
+    "default_title": "Focus Lock",
+    "default_popup": "popup.html",
+    "default_icon": "icon.svg"
+  },
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "web_accessible_resources": [
+    "blocked.html"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{0656618e-aaf5-413f-a86d-7aba7cb57f62}",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}
