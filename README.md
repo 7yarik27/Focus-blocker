@@ -19,16 +19,6 @@ I built Focus Lock for my own studies: during a session it blocks the whole web
 except the sites I actually need — docs, GitHub, university portals. It helped me
 stay on task, so I open-sourced it. MIT licensed, no data collection, no build step.
 
-## Screenshots
-
-| Popup (dark, EN) | Breaks enabled | Light theme (RU) |
-| :---: | :---: | :---: |
-| <img src="screenshots/popup-dark.png" width="250" alt="Popup, dark theme" /> | <img src="screenshots/popup-breaks.png" width="250" alt="Breaks settings" /> | <img src="screenshots/popup-light-ru.png" width="250" alt="Popup, light theme, Russian" /> |
-
-| Session running | Strict mode — no Stop button |
-| :---: | :---: |
-| <img src="screenshots/session-running.png" width="260" alt="Live countdown ring" /> | <img src="screenshots/session-strict.png" width="260" alt="Strict mode session" /> |
-
 ## Features
 
 - **Allowlist blocking** — during a session every website is blocked except the ones you add.
@@ -92,3 +82,5 @@ Header toggles: 🔔 notifications · ☀️/🌙 theme · EN/RU language.
 Focus Lock has no analytics, no accounts and no server of its own. Everything is
 stored locally via `browser.storage`, and the manifest declares
 `data_collection_permissions: none`.
+
+## Project structure
